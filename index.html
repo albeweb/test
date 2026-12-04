@@ -1,14 +1,623 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PRIMEBETON — Бетон с завода в СПб и ЛО</title><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"><style>*{margin:0;padding:0;box-sizing:border-box}:root{--accent:#5A6068;--accent-light:#7A828C;--text:#f0f0f0;--text-dim:#b0b3b8;--bg:#1a1c1e;--card:#26292e;--radius:28px;--radius-btn:12px;--pad:40px}html{scroll-behavior:smooth}body{font-family:'Montserrat',sans-serif;font-weight:400;background:var(--bg);color:#e0e0e0;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}.container{width:100%;max-width:1440px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}h1{font-weight:500;font-size:clamp(2rem,5vw,4rem);line-height:1.15;letter-spacing:-.02em}h2{font-weight:500;font-size:clamp(1.6rem,3.5vw,2.8rem);line-height:1.2;letter-spacing:-.02em;color:var(--text);margin-bottom:clamp(.75rem,1.5vw,1rem)}h3{font-weight:500;font-size:clamp(1.1rem,1.6vw,1.4rem)}.section-subtitle{font-size:clamp(.95rem,1.2vw,1.1rem);color:var(--text-dim);font-weight:300;max-width:720px;margin-bottom:clamp(2rem,4vw,3rem)}section{padding:clamp(60px,7vw,100px) 0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:transparent;border:1.5px solid var(--accent);color:var(--accent);padding:clamp(11px,1vw,14px) clamp(22px,2.4vw,34px);font-family:'Montserrat',sans-serif;font-weight:600;font-size:clamp(.75rem,.9vw,.85rem);letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;border-radius:var(--radius-btn);cursor:pointer;transition:all .25s ease;white-space:nowrap}.btn-primary{background:var(--accent);color:#121415;border-color:var(--accent);box-shadow:0 4px 12px rgba(90,96,104,.25)}.btn-primary:hover{background:var(--accent-light);border-color:var(--accent-light);transform:translateY(-2px)}.btn-outline{background:rgba(90,96,104,.1);color:#fff;backdrop-filter:blur(8px)}.btn-outline:hover{background:var(--accent);color:#121415}.navbar{position:sticky;top:0;z-index:100;padding:clamp(.9rem,1.5vw,1.4rem) 0;background:rgba(18,20,21,.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(90,96,104,.25)}.nav-flex{display:flex;justify-content:space-between;align-items:center;gap:1rem}.logo{font-size:clamp(1.2rem,1.8vw,1.7rem);font-weight:500;letter-spacing:2px;color:var(--text);white-space:nowrap}.logo span{color:var(--accent);font-weight:700}.nav-links{display:flex;gap:clamp(1rem,2vw,2.5rem);flex-wrap:wrap}.nav-links a{text-decoration:none;color:#d0d3d8;font-weight:500;font-size:clamp(.78rem,.95vw,.9rem);transition:color .2s;white-space:nowrap}.nav-links a:hover{color:var(--accent)}.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:#0a0c0e;padding:clamp(60px,8vw,100px) 0}.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;z-index:0}.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.45) 100%)}.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,4vw,4rem);align-items:center;width:100%}.hero-badge{display:flex;align-items:center;gap:clamp(.8rem,1.5vw,1.2rem);margin-bottom:clamp(1.5rem,3vw,2.5rem)}.hero-number{font-size:clamp(4rem,9vw,8rem);font-weight:700;color:var(--accent);line-height:.85;letter-spacing:-.04em}.hero-badge-text{font-size:clamp(.75rem,1.1vw,.95rem);color:var(--text-dim);letter-spacing:.15em;text-transform:uppercase;font-weight:500;line-height:1.4;border-left:2px solid var(--accent);padding-left:clamp(.7rem,1.2vw,1rem)}.hero-content{backdrop-filter:blur(4px);padding:clamp(1.5rem,3vw,2.5rem);border-radius:var(--radius);background:rgba(18,20,21,.45);border-left:3px solid var(--accent)}.hero-title{margin-bottom:clamp(1rem,2vw,1.5rem)}.hero-title .accent{color:var(--accent);font-weight:600}.hero-desc{font-size:clamp(1rem,1.3vw,1.2rem);color:#f5f5f7;font-weight:300;margin-bottom:clamp(1.5rem,2.5vw,2rem);text-shadow:0 1px 2px rgba(0,0,0,.5)}.hero-desc strong{color:var(--accent-light);font-weight:600}.hero-buttons{display:flex;flex-wrap:wrap;gap:1rem}.hero-form-card{background:rgba(26,29,33,.85);backdrop-filter:blur(14px);border-radius:var(--radius);border:1px solid rgba(90,96,104,.35);padding:clamp(1.5rem,3vw,2.5rem);box-shadow:0 20px 50px -20px rgba(0,0,0,.7)}.hero-form-card h3{color:var(--text);margin-bottom:.5rem;font-size:clamp(1.15rem,1.6vw,1.4rem)}.hero-form-card>p{color:var(--text-dim);font-size:clamp(.82rem,1vw,.95rem);margin-bottom:clamp(1rem,1.8vw,1.4rem)}.lead-form{display:flex;flex-direction:column;gap:.75rem}.lead-form input,.lead-form select{width:100%;background:#2a2e34;border:1px solid #3e4249;padding:clamp(11px,1vw,14px) clamp(14px,1.4vw,18px);border-radius:12px;color:#fff;font-family:'Montserrat',sans-serif;font-size:clamp(.85rem,1vw,.95rem);outline:none;transition:border-color .2s}.lead-form input:focus,.lead-form select:focus{border-color:var(--accent)}.lead-form input::placeholder{color:#808790}.lead-form .btn{width:100%}.form-msg{font-size:.85rem;min-height:1.2em;font-weight:500;transition:color .2s}.form-msg.error{color:#e0a07a}.form-msg.success{color:#7fc98a}.benefits-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:clamp(1.2rem,2vw,2rem);margin-top:2rem}.benefit-card{background:var(--card);padding:clamp(1.5rem,2.5vw,2rem);border-radius:var(--radius);border:1px solid rgba(90,96,104,.2);transition:all .3s ease}.benefit-card:hover{border-color:var(--accent);transform:translateY(-5px)}.benefit-icon{font-size:clamp(2rem,3vw,2.5rem);color:var(--accent);margin-bottom:1.2rem}.benefit-card h3{margin-bottom:.6rem}.benefit-card p{color:var(--text-dim);font-size:clamp(.88rem,1vw,.98rem)}.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:clamp(1.2rem,2vw,1.8rem);margin-top:1.5rem}.gallery-card{background:#1a1d21;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(90,96,104,.2);cursor:pointer;transition:transform .3s,box-shadow .3s,border-color .3s}.gallery-card:hover{transform:translateY(-8px);box-shadow:0 25px 35px -12px #000;border-color:var(--accent)}.gallery-img{height:clamp(180px,20vw,240px);background-size:cover;background-position:center;transition:transform .5s}.gallery-card:hover .gallery-img{transform:scale(1.03)}.gallery-info{padding:clamp(1.2rem,1.8vw,1.8rem)}.gallery-info h3{margin-bottom:.4rem}.gallery-meta{display:flex;flex-wrap:wrap;gap:1rem;color:var(--text-dim);font-size:clamp(.72rem,.85vw,.82rem);margin:.7rem 0}.price-tag{color:var(--accent);font-weight:600;margin-top:.7rem;font-size:clamp(1rem,1.2vw,1.1rem)}.price-catalog{background:#16191e;border-radius:var(--radius);padding:clamp(1.2rem,2.5vw,2rem);border:1px solid rgba(90,96,104,.2);overflow-x:auto}.price-table{width:100%;min-width:640px;border-collapse:collapse}.price-table th,.price-table td{padding:clamp(.7rem,1vw,1rem);text-align:left;border-bottom:1px solid rgba(255,255,255,.08);font-size:clamp(.82rem,.95vw,.95rem)}.price-table th{color:var(--accent);font-weight:500}.calculator-box{background:#1e2126;border-radius:var(--radius);padding:clamp(1.3rem,2.5vw,2rem);border:1px solid rgba(90,96,104,.3)}.calc-row{display:flex;flex-wrap:wrap;gap:clamp(1rem,2vw,2rem);margin-bottom:clamp(1.2rem,2vw,2rem);align-items:flex-end}.calc-field{flex:1 1 180px;min-width:160px}.calc-field label{display:block;margin-bottom:.5rem;color:var(--text-dim);font-size:clamp(.75rem,.9vw,.85rem);font-weight:500}.calc-field input,.calc-field select{width:100%;background:#2a2e34;border:1px solid #3e4249;padding:clamp(10px,1vw,13px) clamp(12px,1.2vw,16px);border-radius:12px;color:#fff;font-family:'Montserrat',sans-serif;font-size:clamp(.85rem,1vw,.95rem);outline:none}.calc-field input:focus,.calc-field select:focus{border-color:var(--accent)}.calc-result{background:#0f1113;padding:clamp(1.2rem,2vw,1.8rem);border-radius:20px;text-align:center}.calc-result p{color:var(--text-dim);font-size:clamp(.85rem,1vw,.95rem)}.calc-result span{display:inline-block;margin-top:.4rem;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--accent);font-weight:600}.calc-actions{margin-top:clamp(1.2rem,2vw,1.6rem);display:flex;justify-content:center}.cta-area{background:linear-gradient(135deg,#1a1d21,#121518);border-radius:clamp(24px,3vw,48px);padding:clamp(2rem,5vw,4rem);border:1px solid rgba(90,96,104,.2);text-align:center}.cta-area h3{font-size:clamp(1.4rem,2.5vw,2rem);color:var(--text);margin-bottom:.7rem}.cta-area>p{color:var(--text-dim);font-size:clamp(.9rem,1.1vw,1.05rem);max-width:600px;margin:0 auto clamp(1.5rem,3vw,2rem)}.cta-form{max-width:780px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.8rem}.cta-form .btn{grid-column:1/-1;justify-self:center;min-width:240px}.cta-form .form-msg{grid-column:1/-1;text-align:center}footer{padding:clamp(40px,6vw,60px) 0 30px;background:#0f1113}.footer-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:clamp(1.5rem,3vw,2.5rem)}.footer-grid p{color:var(--text-dim);font-size:clamp(.82rem,.95vw,.92rem);margin:.4rem 0}.footer-grid h4{color:var(--text);font-weight:500;margin-bottom:.7rem;font-size:clamp(.95rem,1.1vw,1.05rem)}.copyright{text-align:center;margin-top:clamp(2rem,4vw,3rem);padding-top:1.5rem;border-top:1px solid #22262b;color:var(--text-dim);font-size:clamp(.75rem,.9vw,.85rem)}.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);z-index:1000;justify-content:center;align-items:center;padding:20px;opacity:0;transition:opacity .3s}.modal.active{display:flex;opacity:1}.modal-content{background:#1a1d21;border-radius:var(--radius);max-width:980px;width:100%;max-height:90vh;overflow-y:auto;border:1px solid rgba(90,96,104,.5);transform:scale(.95);transition:transform .3s}.modal.active .modal-content{transform:scale(1)}.modal-content::-webkit-scrollbar{width:5px}.modal-content::-webkit-scrollbar-track{background:#2a2e34}.modal-content::-webkit-scrollbar-thumb{background:var(--accent);border-radius:3px}.modal-header{padding:clamp(1rem,2vw,1.5rem) clamp(1.2rem,2.5vw,2rem);border-bottom:1px solid rgba(90,96,104,.3);display:flex;justify-content:space-between;align-items:center;gap:1rem}.modal-header h2{font-size:clamp(1.2rem,1.8vw,1.6rem);margin-bottom:0}.modal-close{background:none;border:none;color:var(--text-dim);font-size:2rem;line-height:1;cursor:pointer;transition:color .2s;flex-shrink:0}.modal-close:hover{color:var(--accent)}.modal-body{padding:clamp(1.2rem,2.5vw,2rem);display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,2.5vw,2rem)}.modal-image{border-radius:20px;overflow:hidden;height:clamp(200px,24vw,280px);background-size:cover;background-position:center}.modal-details{display:flex;flex-direction:column;gap:.5rem}.detail-item{display:flex;justify-content:space-between;gap:.8rem;padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.08);flex-wrap:wrap}.detail-label{color:var(--accent);font-weight:500;font-size:.9rem}.detail-value{color:var(--text);font-weight:300;font-size:.9rem;text-align:right;max-width:60%;word-break:break-word}.modal-price{font-size:clamp(1.3rem,2vw,1.8rem);font-weight:600;color:var(--accent);margin-top:.7rem;text-align:right;padding-top:.6rem;border-top:1px solid rgba(90,96,104,.3)}.modal-footer{padding:clamp(1rem,2vw,1.5rem) clamp(1.2rem,2.5vw,2rem);border-top:1px solid rgba(90,96,104,.3)}.fade-up{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}.fade-up.appear{opacity:1;transform:translateY(0)}@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-form-card{max-width:500px;margin:0 auto;width:100%}.modal-body{grid-template-columns:1fr}.detail-value{max-width:100%;text-align:left}.detail-item{flex-direction:column;align-items:flex-start;gap:.3rem}}@media(max-width:560px){:root{--pad:20px}.nav-links{gap:.8rem}.hero-buttons{justify-content:center}}</style></head><body>
-<nav class="navbar"><div class="container nav-flex"><div class="logo">PRIME<span>BETON</span></div><div class="nav-links"><a href="#home">Главная</a><a href="#gallery">Продукция</a><a href="#catalog">Цены</a><a href="#calculator">Калькулятор</a><a href="#contacts">Контакты</a></div></div></nav>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="PRIMEBETON — производство и доставка бетона в СПб и ЛО. 14 лет на рынке. Экономьте до 30% напрямую с завода. Лабораторный контроль по ГОСТ.">
+<meta name="theme-color" content="#1a1c1e">
+<title>PRIMEBETON — Бетон с завода в СПб и ЛО</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=70">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --accent:#A8B0BA;
+  --accent-hover:#BCC4CE;
+  --accent-strong:#D4DAE0;
+  --decor:#5A6068;
+  --text:#F0F2F4;
+  --text-dim:#B8BDC4;
+  --text-muted:#8A929E;
+  --bg:#1a1c1e;
+  --card:#26292e;
+  --input-bg:#2a2e34;
+  --input-border:#3e4249;
+  --radius:28px;
+  --radius-btn:12px;
+  --pad:40px;
+  --err:#FF9B7A;
+  --ok:#7FD89A;
+}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,system-ui,-apple-system,sans-serif;font-weight:400;background:var(--bg);color:#e0e0e0;line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.container{width:100%;max-width:1440px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+h1{font-weight:500;font-size:clamp(2rem,5vw,4rem);line-height:1.15;letter-spacing:-.02em}
+h2{font-weight:500;font-size:clamp(1.6rem,3.5vw,2.8rem);line-height:1.2;letter-spacing:-.02em;color:var(--text);margin-bottom:clamp(.75rem,1.5vw,1rem)}
+h3{font-weight:500;font-size:clamp(1.1rem,1.6vw,1.4rem)}
+.section-subtitle{font-size:clamp(.95rem,1.2vw,1.1rem);color:var(--text-dim);font-weight:400;max-width:720px;margin-bottom:clamp(2rem,4vw,3rem)}
+section{padding:clamp(60px,7vw,100px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:transparent;border:1.5px solid var(--accent);color:var(--accent);padding:clamp(11px,1vw,14px) clamp(22px,2.4vw,34px);font-family:inherit;font-weight:600;font-size:clamp(.75rem,.9vw,.85rem);letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;border-radius:var(--radius-btn);cursor:pointer;transition:background .2s,color .2s,transform .2s;white-space:nowrap}
+.btn:focus-visible{outline:2px solid var(--accent-strong);outline-offset:3px}
+.btn-primary{background:var(--accent);color:#0F1113;border-color:var(--accent);box-shadow:0 4px 12px rgba(0,0,0,.35)}
+.btn-primary:hover{background:var(--accent-hover);border-color:var(--accent-hover);transform:translateY(-2px)}
+.btn-outline{background:rgba(168,176,186,.12);color:#fff}
+.btn-outline:hover{background:var(--accent);color:#0F1113}
+.navbar{position:sticky;top:0;z-index:100;padding:clamp(.9rem,1.5vw,1.4rem) 0;background:rgba(18,20,21,.95);border-bottom:1px solid rgba(168,176,186,.2)}
+.nav-flex{display:flex;justify-content:space-between;align-items:center;gap:1rem;position:relative}
+.logo{font-size:clamp(1.2rem,1.8vw,1.7rem);font-weight:500;letter-spacing:2px;color:var(--text);white-space:nowrap}
+.logo span{color:var(--accent);font-weight:700}
+.nav-links{display:flex;gap:clamp(1rem,2vw,2.5rem);flex-wrap:wrap}
+.nav-links a{text-decoration:none;color:#D0D4D9;font-weight:500;font-size:clamp(.78rem,.95vw,.9rem);transition:color .2s;white-space:nowrap}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--accent)}
+.nav-toggle{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:42px;height:42px;background:transparent;border:1.5px solid var(--accent);border-radius:10px;cursor:pointer;padding:0;flex-shrink:0;transition:background .2s}
+.nav-toggle:hover{background:rgba(168,176,186,.1)}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--accent);border-radius:2px;transition:transform .3s,opacity .3s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:90;opacity:0;pointer-events:none;transition:opacity .3s}
+.nav-overlay.show{opacity:1;pointer-events:auto}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:#0a0c0e;padding:clamp(60px,8vw,100px) 0}
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.hero-bg img{width:100%;height:100%;object-fit:cover}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.5) 100%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,4vw,4rem);align-items:center;width:100%}
+.hero-badge{display:flex;align-items:center;gap:clamp(.8rem,1.5vw,1.2rem);margin-bottom:clamp(1.5rem,3vw,2.5rem)}
+.hero-number{font-size:clamp(4rem,9vw,8rem);font-weight:700;color:var(--accent);line-height:.85;letter-spacing:-.04em}
+.hero-badge-text{font-size:clamp(.75rem,1.1vw,.95rem);color:#E0E3E7;letter-spacing:.15em;text-transform:uppercase;font-weight:500;line-height:1.4;border-left:2px solid var(--accent);padding-left:clamp(.7rem,1.2vw,1rem)}
+.hero-content{padding:clamp(1.5rem,3vw,2.5rem);border-radius:var(--radius);background:rgba(18,20,21,.78);border-left:3px solid var(--accent)}
+.hero-title{margin-bottom:clamp(1rem,2vw,1.5rem)}
+.hero-title .accent{color:var(--accent);font-weight:600}
+.hero-desc{font-size:clamp(1rem,1.3vw,1.2rem);color:#F5F7F9;font-weight:400;margin-bottom:clamp(1.5rem,2.5vw,2rem)}
+.hero-desc strong{color:var(--accent-strong);font-weight:600}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:1rem}
+.hero-form-card{background:rgba(26,29,33,.92);border-radius:var(--radius);border:1px solid rgba(168,176,186,.3);padding:clamp(1.5rem,3vw,2.5rem);box-shadow:0 20px 50px -20px rgba(0,0,0,.7)}
+.hero-form-card h3{color:var(--text);margin-bottom:.5rem;font-size:clamp(1.15rem,1.6vw,1.4rem)}
+.hero-form-card>p{color:var(--text-dim);font-size:clamp(.82rem,1vw,.95rem);margin-bottom:clamp(1rem,1.8vw,1.4rem)}
+.lead-form{display:flex;flex-direction:column;gap:.75rem}
+.lead-form input,.lead-form select{width:100%;background:var(--input-bg);border:1px solid var(--input-border);padding:clamp(11px,1vw,14px) clamp(14px,1.4vw,18px);border-radius:12px;color:#fff;font-family:inherit;font-size:clamp(.85rem,1vw,.95rem);outline:none;transition:border-color .2s}
+.lead-form input:focus,.lead-form select:focus{border-color:var(--accent)}
+.lead-form input::placeholder{color:#8890A0;opacity:1}
+.lead-form .btn{width:100%}
+.form-msg{font-size:.85rem;min-height:1.2em;font-weight:500;transition:color .2s}
+.form-msg.error{color:var(--err)}
+.form-msg.success{color:var(--ok)}
+.benefits-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:clamp(1.2rem,2vw,2rem);margin-top:2rem}
+.benefit-card{background:var(--card);padding:clamp(1.5rem,2.5vw,2rem);border-radius:var(--radius);border:1px solid rgba(168,176,186,.2);transition:border-color .3s,transform .3s}
+.benefit-card:hover{border-color:var(--accent);transform:translateY(-5px)}
+.benefit-icon{width:clamp(2rem,3vw,2.5rem);height:clamp(2rem,3vw,2.5rem);color:var(--accent);margin-bottom:1.2rem}
+.benefit-card h3{margin-bottom:.6rem;color:var(--text)}
+.benefit-card p{color:var(--text-dim);font-size:clamp(.88rem,1vw,.98rem)}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:clamp(1.2rem,2vw,1.8rem);margin-top:1.5rem;content-visibility:auto;contain-intrinsic-size:auto 400px}
+.gallery-card{background:#1a1d21;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(168,176,186,.2);cursor:pointer;transition:transform .3s,box-shadow .3s,border-color .3s}
+.gallery-card:hover{transform:translateY(-8px);box-shadow:0 25px 35px -12px #000;border-color:var(--accent)}
+.gallery-card:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.gallery-img{aspect-ratio:4/3;overflow:hidden;background:#222528}
+.gallery-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gallery-card:hover .gallery-img img{transform:scale(1.03)}
+.gallery-info{padding:clamp(1.2rem,1.8vw,1.8rem)}
+.gallery-info h3{margin-bottom:.4rem;color:var(--text)}
+.gallery-meta{display:flex;flex-wrap:wrap;gap:1rem;color:var(--text-dim);font-size:clamp(.75rem,.88vw,.85rem);margin:.7rem 0}
+.gallery-meta span{display:inline-flex;align-items:center;gap:.3rem}
+.gallery-meta svg{width:14px;height:14px;flex-shrink:0}
+.gallery-info>p{color:var(--text-dim);font-size:.9rem;margin:.5rem 0}
+.price-tag{color:var(--accent);font-weight:600;margin-top:.7rem;font-size:clamp(1rem,1.2vw,1.1rem)}
+.price-catalog{background:#16191e;border-radius:var(--radius);padding:clamp(1.2rem,2.5vw,2rem);border:1px solid rgba(168,176,186,.2);overflow-x:auto;content-visibility:auto;contain-intrinsic-size:auto 500px}
+.price-table{width:100%;min-width:640px;border-collapse:collapse}
+.price-table th,.price-table td{padding:clamp(.7rem,1vw,1rem);text-align:left;border-bottom:1px solid rgba(255,255,255,.1);font-size:clamp(.82rem,.95vw,.95rem);color:#E8EBEE}
+.price-table th{color:var(--accent);font-weight:600}
+.calculator-box{background:#1e2126;border-radius:var(--radius);padding:clamp(1.3rem,2.5vw,2rem);border:1px solid rgba(168,176,186,.3)}
+.calc-row{display:flex;flex-wrap:wrap;gap:clamp(1rem,2vw,2rem);margin-bottom:clamp(1.2rem,2vw,2rem);align-items:flex-end}
+.calc-field{flex:1 1 180px;min-width:160px}
+.calc-field label{display:block;margin-bottom:.5rem;color:var(--text-dim);font-size:clamp(.78rem,.92vw,.88rem);font-weight:500}
+.calc-field input,.calc-field select{width:100%;background:var(--input-bg);border:1px solid var(--input-border);padding:clamp(10px,1vw,13px) clamp(12px,1.2vw,16px);border-radius:12px;color:#fff;font-family:inherit;font-size:clamp(.85rem,1vw,.95rem);outline:none}
+.calc-field input:focus,.calc-field select:focus{border-color:var(--accent)}
+.calc-result{background:#0f1113;padding:clamp(1.2rem,2vw,1.8rem);border-radius:20px;text-align:center}
+.calc-result p{color:var(--text-dim);font-size:clamp(.85rem,1vw,.95rem)}
+.calc-result span{display:inline-block;margin-top:.4rem;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--accent);font-weight:600}
+.calc-actions{margin-top:clamp(1.2rem,2vw,1.6rem);display:flex;justify-content:center}
+.cta-area{background:linear-gradient(135deg,#1a1d21,#121518);border-radius:clamp(24px,3vw,48px);padding:clamp(2rem,5vw,4rem);border:1px solid rgba(168,176,186,.2);text-align:center}
+.cta-area h3{font-size:clamp(1.4rem,2.5vw,2rem);color:var(--text);margin-bottom:.7rem}
+.cta-area>p{color:var(--text-dim);font-size:clamp(.9rem,1.1vw,1.05rem);max-width:600px;margin:0 auto clamp(1.5rem,3vw,2rem)}
+.cta-form{max-width:780px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.8rem}
+.cta-form .btn{grid-column:1/-1;justify-self:center;min-width:240px}
+.cta-form .form-msg{grid-column:1/-1;text-align:center}
+footer{padding:clamp(40px,6vw,60px) 0 30px;background:#0f1113}
+.footer-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:clamp(1.5rem,3vw,2.5rem)}
+.footer-grid p{color:var(--text-dim);font-size:clamp(.85rem,.95vw,.92rem);margin:.4rem 0;display:flex;align-items:center;gap:.5rem}
+.footer-grid h4{color:var(--text);font-weight:500;margin-bottom:.7rem;font-size:clamp(.95rem,1.1vw,1.05rem)}
+.footer-grid svg{width:16px;height:16px;color:var(--accent);flex-shrink:0}
+.footer-grid a{text-decoration:none}
+.footer-grid a:hover{color:var(--accent)}
+.copyright{text-align:center;margin-top:clamp(2rem,4vw,3rem);padding-top:1.5rem;border-top:1px solid #22262b;color:var(--text-muted);font-size:clamp(.78rem,.9vw,.85rem)}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:1000;justify-content:center;align-items:center;padding:20px;opacity:0;transition:opacity .3s}
+.modal.active{display:flex;opacity:1}
+.modal-content{background:#1a1d21;border-radius:var(--radius);max-width:980px;width:100%;max-height:90vh;overflow-y:auto;border:1px solid rgba(168,176,186,.4);transform:scale(.95);transition:transform .3s}
+.modal.active .modal-content{transform:scale(1)}
+.modal-header{padding:clamp(1rem,2vw,1.5rem) clamp(1.2rem,2.5vw,2rem);border-bottom:1px solid rgba(168,176,186,.25);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.modal-header h2{font-size:clamp(1.2rem,1.8vw,1.6rem);margin-bottom:0}
+.modal-close{background:none;border:none;color:var(--text-dim);font-size:2rem;line-height:1;cursor:pointer;transition:color .2s;flex-shrink:0;padding:0 8px}
+.modal-close:hover,.modal-close:focus-visible{color:var(--accent)}
+.modal-body{padding:clamp(1.2rem,2.5vw,2rem);display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,2.5vw,2rem)}
+.modal-image{border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:#222528}
+.modal-image img{width:100%;height:100%;object-fit:cover}
+.modal-details{display:flex;flex-direction:column;gap:.5rem}
+.detail-item{display:flex;justify-content:space-between;gap:.8rem;padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.1);flex-wrap:wrap}
+.detail-label{color:var(--accent);font-weight:600;font-size:.9rem}
+.detail-value{color:var(--text);font-weight:400;font-size:.9rem;text-align:right;max-width:60%;word-break:break-word}
+.modal-price{font-size:clamp(1.3rem,2vw,1.8rem);font-weight:600;color:var(--accent);margin-top:.7rem;text-align:right;padding-top:.6rem;border-top:1px solid rgba(168,176,186,.3)}
+.modal-footer{padding:clamp(1rem,2vw,1.5rem) clamp(1.2rem,2.5vw,2rem);border-top:1px solid rgba(168,176,186,.25)}
+.fade-up{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.fade-up.appear{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media(max-width:900px){
+  .nav-toggle{display:flex}
+  .nav-links{position:absolute;top:calc(100% + clamp(.9rem,1.5vw,1.4rem));left:0;right:0;background:#121415;flex-direction:column;gap:0;padding:.5rem 0;border-bottom:1px solid rgba(168,176,186,.2);display:none;max-height:calc(100vh - 90px);overflow-y:auto;box-shadow:0 20px 40px -10px rgba(0,0,0,.6)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:16px var(--pad);font-size:1rem;border-bottom:1px solid rgba(168,176,186,.1);width:100%}
+  .nav-links a:last-child{border-bottom:none}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-form-card{max-width:500px;margin:0 auto;width:100%}
+  .modal-body{grid-template-columns:1fr}
+  .detail-value{max-width:100%;text-align:left}
+  .detail-item{flex-direction:column;align-items:flex-start;gap:.3rem}
+}
+@media(max-width:768px){
+  :root{--pad:10px}
+  .hero-buttons{justify-content:center}
+  .nav-links a{font-size:.95rem}
+}
+</style>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-industry" viewBox="0 0 24 24"><path d="M2 21h20M4 21V9l6 4V9l6 4V3h4v18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 4h15v12H1zM16 8h4l3 3v5h-7V8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="5.5" cy="18.5" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18.5" cy="18.5" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L5 19a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-10V3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2 2 7v10l10 5 10-5V7zM2 7l10 5 10-5M12 12v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2 6 10a6 6 0 1 0 12 0z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s8-8 8-13a8 8 0 1 0-16 0c0 5 8 13 8 13z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 3a2 2 0 0 1-.5 2L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2-.5c1 .3 2 .6 3 .7a2 2 0 0 1 1.7 2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path d="M22 3 2 11l6 2 2 6 3-4 5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 9c0 4 3 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+
+<div class="nav-overlay" id="navOverlay"></div>
+
+<nav class="navbar">
+  <div class="container nav-flex">
+    <div class="logo">PRIME<span>BETON</span></div>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Главная</a>
+      <a href="#gallery">Продукция</a>
+      <a href="#catalog">Цены</a>
+      <a href="#calculator">Калькулятор</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
 <main>
-<section class="hero" id="home"><div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=80')"></div><div class="container hero-grid"><div class="hero-content fade-up"><div class="hero-badge"><span class="hero-number">14</span><span class="hero-badge-text">ЛЕТ<br>производим<br>и доставляем</span></div><h1 class="hero-title"><span class="accent">БЕТОН</span><br>в СПб и ЛО</h1><p class="hero-desc"><strong>Экономьте до 30%</strong> — покупая напрямую с завода. Собственное производство, лабораторный контроль, доставка от 1 м³.</p><div class="hero-buttons"><a href="#calculator" class="btn btn-primary">Рассчитать стоимость</a><a href="#gallery" class="btn btn-outline">Продукция</a></div></div><div class="hero-form-card fade-up"><h3>Узнать цену</h3><p>Оставьте номер — перезвоним за 15 минут</p><form class="lead-form" data-form="hero"><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required><button type="submit" class="btn btn-primary">Перезвоните мне</button><div class="form-msg"></div></form></div></div></section>
-<section><div class="container"><h2 class="fade-up">Почему выбирают <span style="color:var(--accent)">наш бетон</span></h2><p class="section-subtitle fade-up">Прямые цены с завода, стабильное качество и доставка точно в срок.</p><div class="benefits-grid"><div class="benefit-card fade-up"><div class="benefit-icon"><i class="fas fa-industry"></i></div><h3>Собственное производство</h3><p>Современный бетонный завод полного цикла в Ленинградской области. Без посредников и наценок.</p></div><div class="benefit-card fade-up"><div class="benefit-icon"><i class="fas fa-truck"></i></div><h3>Доставка по СПб и ЛО</h3><p>Собственный автопарк миксеров 7–12 м³. Оперативная доставка от 1 м³, в том числе в день заказа.</p></div><div class="benefit-card fade-up"><div class="benefit-icon"><i class="fas fa-flask"></i></div><h3>Лабораторный контроль</h3><p>Каждая партия проходит проверку прочности, подвижности и морозостойкости. Паспорт качества по ГОСТ 7473-2010.</p></div></div></div></section>
-<section id="gallery" style="background:#16191e"><div class="container"><h2 class="fade-up">Продукция завода</h2><p class="section-subtitle fade-up">Кликните на карточку, чтобы увидеть подробные характеристики марки</p><div class="gallery-grid" id="galleryGrid"></div></div></section>
-<section id="catalog"><div class="container"><h2 class="fade-up">Прайс-лист на бетон</h2><p class="section-subtitle fade-up">Фиксированные цены напрямую с завода. Доставка рассчитывается отдельно.</p><div class="price-catalog fade-up"><table class="price-table"><thead><tr><th>Марка</th><th>Класс</th><th>Прочность</th><th>Морозост.</th><th>Водонепр.</th><th>Цена за м³</th></tr></thead><tbody><tr><td>Бетон М100</td><td>B7,5</td><td>7,5 МПа</td><td>F50</td><td>W2</td><td>от 3 800 ₽</td></tr><tr><td>Бетон М150</td><td>B12,5</td><td>12,5 МПа</td><td>F75</td><td>W2</td><td>от 4 100 ₽</td></tr><tr><td>Бетон М200</td><td>B15</td><td>15 МПа</td><td>F100</td><td>W4</td><td>от 4 400 ₽</td></tr><tr><td>Бетон М250</td><td>B20</td><td>20 МПа</td><td>F100</td><td>W4</td><td>от 4 700 ₽</td></tr><tr><td>Бетон М300</td><td>B22,5</td><td>22,5 МПа</td><td>F200</td><td>W6</td><td>от 5 100 ₽</td></tr><tr><td>Бетон М350</td><td>B25</td><td>25 МПа</td><td>F200</td><td>W8</td><td>от 5 500 ₽</td></tr><tr><td>Бетон М400</td><td>B30</td><td>30 МПа</td><td>F300</td><td>W8</td><td>от 5 900 ₽</td></tr></tbody></table></div></div></section>
-<section id="calculator"><div class="container"><h2 class="fade-up">Рассчитайте стоимость бетона</h2><p class="section-subtitle fade-up">Выберите параметры — стоимость обновится мгновенно.</p><div class="calculator-box fade-up"><div class="calc-row"><div class="calc-field"><label>Объём (м³)</label><input type="number" id="volume" value="10" step="1" min="1"></div><div class="calc-field"><label>Марка бетона</label><select id="grade"><option value="4400">М200 (B15)</option><option value="5100">М300 (B22,5)</option><option value="5500">М350 (B25)</option><option value="5900">М400 (B30)</option></select></div><div class="calc-field"><label>Доставка</label><select id="delivery"><option value="0">Самовывоз</option><option value="1500">По СПб</option><option value="2500">До 30 км от КАД</option><option value="4000">До 60 км от КАД</option></select></div></div><div class="calc-row"><div class="calc-field"><label>Добавки</label><select id="additive"><option value="0">Без добавок</option><option value="350">Пластификатор</option><option value="550">Гидрофобизатор</option><option value="450">Ускоритель твердения</option></select></div><div class="calc-field"><label>Разгрузка</label><select id="unloading"><option value="0">Миксер (самотёк)</option><option value="6000">Бетононасос</option><option value="3000">Ленточный транспортёр</option></select></div></div><div class="calc-result"><p>Ориентировочная стоимость</p><span id="totalPrice">0 ₽</span></div><div class="calc-actions"><a href="#contacts" class="btn btn-primary">Оформить заказ</a></div></div></div></section>
-<section id="contacts"><div class="container"><div class="cta-area fade-up"><h3>Закажите бетон с завода</h3><p>Оставьте заявку — менеджер свяжется в течение 15 минут и рассчитает точную стоимость.</p><form class="lead-form cta-form" data-form="main"><input type="text" name="name" placeholder="Ваше имя" required><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required><select name="volume"><option value="">Объём</option><option>1–5 м³</option><option>5–20 м³</option><option>20+ м³</option></select><button type="submit" class="btn btn-primary">Отправить заявку</button><div class="form-msg"></div></form></div></div></section>
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=70"
+         alt="" width="1200" height="800" fetchpriority="high" decoding="async">
+  </div>
+  <div class="container hero-grid">
+    <div class="hero-content fade-up">
+      <div class="hero-badge">
+        <span class="hero-number">14</span>
+        <span class="hero-badge-text">ЛЕТ<br>производим<br>и доставляем</span>
+      </div>
+      <h1 class="hero-title"><span class="accent">БЕТОН</span><br>в СПб и ЛО</h1>
+      <p class="hero-desc"><strong>Экономьте до 30%</strong> — покупая напрямую с завода. Собственное производство, лабораторный контроль, доставка от 1 м³.</p>
+      <div class="hero-buttons">
+        <a href="#calculator" class="btn btn-primary">Рассчитать стоимость</a>
+        <a href="#gallery" class="btn btn-outline">Продукция</a>
+      </div>
+    </div>
+    <div class="hero-form-card fade-up">
+      <h3>Узнать цену</h3>
+      <p>Оставьте номер — перезвоним за 15 минут</p>
+      <form class="lead-form" data-form="hero" novalidate>
+        <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required autocomplete="tel" aria-label="Телефон">
+        <button type="submit" class="btn btn-primary">Перезвоните мне</button>
+        <div class="form-msg" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="fade-up">Почему выбирают <span style="color:var(--accent)">наш бетон</span></h2>
+    <p class="section-subtitle fade-up">Прямые цены с завода, стабильное качество и доставка точно в срок.</p>
+    <div class="benefits-grid">
+      <div class="benefit-card fade-up">
+        <svg class="benefit-icon" aria-hidden="true"><use href="#i-industry"/></svg>
+        <h3>Собственное производство</h3>
+        <p>Современный бетонный завод полного цикла в Ленинградской области. Без посредников и наценок.</p>
+      </div>
+      <div class="benefit-card fade-up">
+        <svg class="benefit-icon" aria-hidden="true"><use href="#i-truck"/></svg>
+        <h3>Доставка по СПб и ЛО</h3>
+        <p>Собственный автопарк миксеров 7–12 м³. Оперативная доставка от 1 м³, в том числе в день заказа.</p>
+      </div>
+      <div class="benefit-card fade-up">
+        <svg class="benefit-icon" aria-hidden="true"><use href="#i-flask"/></svg>
+        <h3>Лабораторный контроль</h3>
+        <p>Каждая партия проходит проверку прочности, подвижности и морозостойкости. Паспорт качества по ГОСТ 7473-2010.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" style="background:#16191e">
+  <div class="container">
+    <h2 class="fade-up">Продукция завода</h2>
+    <p class="section-subtitle fade-up">Кликните на карточку, чтобы увидеть подробные характеристики марки</p>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<section id="catalog">
+  <div class="container">
+    <h2 class="fade-up">Прайс-лист на бетон</h2>
+    <p class="section-subtitle fade-up">Фиксированные цены напрямую с завода. Доставка рассчитывается отдельно.</p>
+    <div class="price-catalog fade-up">
+      <table class="price-table">
+        <thead><tr><th>Марка</th><th>Класс</th><th>Прочность</th><th>Морозост.</th><th>Водонепр.</th><th>Цена за м³</th></tr></thead>
+        <tbody>
+          <tr><td>Бетон М100</td><td>B7,5</td><td>7,5 МПа</td><td>F50</td><td>W2</td><td>от 3 800 ₽</td></tr>
+          <tr><td>Бетон М150</td><td>B12,5</td><td>12,5 МПа</td><td>F75</td><td>W2</td><td>от 4 100 ₽</td></tr>
+          <tr><td>Бетон М200</td><td>B15</td><td>15 МПа</td><td>F100</td><td>W4</td><td>от 4 400 ₽</td></tr>
+          <tr><td>Бетон М250</td><td>B20</td><td>20 МПа</td><td>F100</td><td>W4</td><td>от 4 700 ₽</td></tr>
+          <tr><td>Бетон М300</td><td>B22,5</td><td>22,5 МПа</td><td>F200</td><td>W6</td><td>от 5 100 ₽</td></tr>
+          <tr><td>Бетон М350</td><td>B25</td><td>25 МПа</td><td>F200</td><td>W8</td><td>от 5 500 ₽</td></tr>
+          <tr><td>Бетон М400</td><td>B30</td><td>30 МПа</td><td>F300</td><td>W8</td><td>от 5 900 ₽</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="calculator">
+  <div class="container">
+    <h2 class="fade-up">Рассчитайте стоимость бетона</h2>
+    <p class="section-subtitle fade-up">Выберите параметры — стоимость обновится мгновенно.</p>
+    <div class="calculator-box fade-up">
+      <div class="calc-row">
+        <div class="calc-field">
+          <label for="volume">Объём (м³)</label>
+          <input type="number" id="volume" value="10" step="1" min="1">
+        </div>
+        <div class="calc-field">
+          <label for="grade">Марка бетона</label>
+          <select id="grade">
+            <option value="4400">М200 (B15)</option>
+            <option value="5100">М300 (B22,5)</option>
+            <option value="5500">М350 (B25)</option>
+            <option value="5900">М400 (B30)</option>
+          </select>
+        </div>
+        <div class="calc-field">
+          <label for="delivery">Доставка</label>
+          <select id="delivery">
+            <option value="0">Самовывоз</option>
+            <option value="1500">По СПб</option>
+            <option value="2500">До 30 км от КАД</option>
+            <option value="4000">До 60 км от КАД</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-row">
+        <div class="calc-field">
+          <label for="additive">Добавки</label>
+          <select id="additive">
+            <option value="0">Без добавок</option>
+            <option value="350">Пластификатор</option>
+            <option value="550">Гидрофобизатор</option>
+            <option value="450">Ускоритель твердения</option>
+          </select>
+        </div>
+        <div class="calc-field">
+          <label for="unloading">Разгрузка</label>
+          <select id="unloading">
+            <option value="0">Миксер (самотёк)</option>
+            <option value="6000">Бетононасос</option>
+            <option value="3000">Ленточный транспортёр</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-result">
+        <p>Ориентировочная стоимость</p>
+        <span id="totalPrice">0 ₽</span>
+      </div>
+      <div class="calc-actions">
+        <a href="#contacts" class="btn btn-primary">Оформить заказ</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="container">
+    <div class="cta-area fade-up">
+      <h3>Закажите бетон с завода</h3>
+      <p>Оставьте заявку — менеджер свяжется в течение 15 минут и рассчитает точную стоимость.</p>
+      <form class="lead-form cta-form" data-form="main" novalidate>
+        <input type="text" name="name" placeholder="Ваше имя" required autocomplete="name" aria-label="Имя">
+        <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required autocomplete="tel" aria-label="Телефон">
+        <select name="volume" aria-label="Объём">
+          <option value="">Объём</option>
+          <option>1–5 м³</option>
+          <option>5–20 м³</option>
+          <option>20+ м³</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+        <div class="form-msg" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
 </main>
-<footer><div class="container"><div class="footer-grid"><div><div class="logo" style="font-size:1.4rem">PRIME<span>BETON</span></div><p>Производство и доставка бетона в СПб и ЛО.<br>14 лет на рынке. Экономьте до 30% напрямую с завода.</p></div><div><h4>Контакты</h4><p><i class="fas fa-map-marker-alt" style="color:var(--accent)"></i> СПб, ул. Бетонная, 14</p><p><i class="fas fa-phone-alt" style="color:var(--accent)"></i> +7 (812) 888-77-66</p><p><i class="fas fa-envelope" style="color:var(--accent)"></i> zakaz@primebeton.ru</p></div><div><h4>Мы в сети</h4><p><i class="fab fa-telegram" style="color:var(--accent)"></i> @primebeton</p><p><i class="fab fa-whatsapp" style="color:var(--accent)"></i> +7 (812) 888-77-66</p></div></div><div class="copyright">© 2025 PRIMEBETON. Все права защищены.</div></div></footer>
-<div id="productModal" class="modal"><div class="modal-content"><div class="modal-header"><h2 id="modalTitle">Бетон М300</h2><button class="modal-close" id="closeModalBtn" aria-label="Закрыть">&times;</button></div><div class="modal-body"><div class="modal-image" id="modalImage"></div><div class="modal-details" id="modalDetails"></div></div><div class="modal-footer"><form class="lead-form" data-form="modal"><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required><button type="submit" class="btn btn-primary">Заказать этот бетон</button><div class="form-msg"></div></form></div></div></div>
-<script>!function(){var P=[{id:1,t:"Бетон М100",c:"B7,5",s:"7,5 МПа",f:"F50",w:"W2",u:"Подготовительные работы, стяжки, фундаментные подушки.",p:"от 3 800 ₽/м³",m:"https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"},{id:2,t:"Бетон М150",c:"B12,5",s:"12,5 МПа",f:"F75",w:"W2",u:"Ленточные фундаменты малоэтажных зданий, дорожки.",p:"от 4 100 ₽/м³",m:"https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"},{id:3,t:"Бетон М200",c:"B15",s:"15 МПа",f:"F100",w:"W4",u:"Фундаменты частных домов, площадки, монолитные работы.",p:"от 4 400 ₽/м³",m:"https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"},{id:4,t:"Бетон М250",c:"B20",s:"20 МПа",f:"F100",w:"W4",u:"Монолитные плиты, перекрытия, ответственные конструкции.",p:"от 4 700 ₽/м³",m:"https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"},{id:5,t:"Бетон М300",c:"B22,5",s:"22,5 МПа",f:"F200",w:"W6",u:"Несущие конструкции, плиты перекрытия, фундаменты.",p:"от 5 100 ₽/м³",m:"https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"},{id:6,t:"Бетон М350",c:"B25",s:"25 МПа",f:"F200",w:"W8",u:"Монолитные каркасы, колонны, ригели, гидротехнические объекты.",p:"от 5 500 ₽/м³",m:"https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"},{id:7,t:"Бетон М400",c:"B30",s:"30 МПа",f:"F300",w:"W8",u:"Высоконагруженные конструкции, мосты, промышленные полы.",p:"от 5 900 ₽/м³",m:"https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"}];var G=document.getElementById('galleryGrid'),M=document.getElementById('productModal'),T=document.getElementById('modalTitle'),I=document.getElementById('modalImage'),D=document.getElementById('modalDetails');function O(a){var x=null,k;for(k=0;k<P.length;k++){if(P[k].id===a){x=P[k];break}}if(!x)return;T.textContent=x.t;I.style.backgroundImage="url('"+x.m+"')";D.innerHTML='<div class="detail-item"><span class="detail-label">Класс</span><span class="detail-value">'+x.c+'</span></div><div class="detail-item"><span class="detail-label">Прочность</span><span class="detail-value">'+x.s+'</span></div><div class="detail-item"><span class="detail-label">Морозостойкость</span><span class="detail-value">'+x.f+'</span></div><div class="detail-item"><span class="detail-label">Водонепроницаемость</span><span class="detail-value">'+x.w+'</span></div><div class="detail-item"><span class="detail-label">Применение</span><span class="detail-value">'+x.u+'</span></div><div class="modal-price">'+x.p+'</div>';M.classList.add('active');document.body.style.overflow='hidden'}function C(){M.classList.remove('active');document.body.style.overflow=''}for(var k=0;k<P.length;k++){(function(x){var e=document.createElement('div');e.className='gallery-card fade-up';e.innerHTML='<div class="gallery-img" style="background-image:url(\''+x.m+'\');"></div><div class="gallery-info"><h3>'+x.t+'</h3><div class="gallery-meta"><span><i class="fas fa-cubes"></i> '+x.c+'</span><span><i class="fas fa-snowflake"></i> '+x.f+'</span><span><i class="fas fa-tint"></i> '+x.w+'</span></div><p style="color:var(--text-dim);font-size:.9rem">'+x.u+'</p><div class="price-tag">'+x.p+'</div></div>';e.addEventListener('click',function(){O(x.id)});G.appendChild(e)})(P[k])}document.getElementById('closeModalBtn').addEventListener('click',C);M.addEventListener('click',function(e){if(e.target===M)C()});document.addEventListener('keydown',function(e){if(e.key==='Escape')C()});function U(){var v=parseFloat(document.getElementById('volume').value)||1,g=parseFloat(document.getElementById('grade').value),d=parseFloat(document.getElementById('delivery').value),a=parseFloat(document.getElementById('additive').value),u=parseFloat(document.getElementById('unloading').value),t=v*g+d+a*v+u;document.getElementById('totalPrice').textContent=Math.round(t).toLocaleString('ru-RU')+' ₽'}['volume','grade','delivery','additive','unloading'].forEach(function(id){var el=document.getElementById(id);el.addEventListener('input',U);el.addEventListener('change',U)});U();function S(el,t,ty){el.textContent=t;el.className='form-msg '+ty;setTimeout(function(){if(el.textContent===t){el.textContent='';el.className='form-msg'}},5e3)}document.querySelectorAll('.lead-form').forEach(function(f){var m=f.querySelector('.form-msg');f.addEventListener('submit',function(e){e.preventDefault();var ph=f.querySelector('input[type=tel]'),nm=f.querySelector('input[type=text]');if(ph.value.replace(/\D/g,'').length<10){S(m,'Укажите корректный телефон','error');ph.focus();return}if(nm&&!nm.value.trim()){S(m,'Укажите ваше имя','error');nm.focus();return}S(m,'✓ Заявка отправлена! Перезвоним в течение 15 минут','success');f.reset();if(f.dataset.form==='modal')setTimeout(C,1200)})});document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var h=a.getAttribute('href');if(h==='#')return;var t=document.querySelector(h);if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}})});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('appear');io.unobserve(en.target)}})},{threshold:.08});document.querySelectorAll('.fade-up').forEach(function(el){io.observe(el)})}();</script>
-</body></html>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="font-size:1.4rem">PRIME<span>BETON</span></div>
+        <p style="display:block">Производство и доставка бетона в СПб и ЛО.<br>14 лет на рынке. Экономьте до 30% напрямую с завода.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p><svg aria-hidden="true"><use href="#i-pin"/></svg> СПб, ул. Бетонная, 14</p>
+        <p><svg aria-hidden="true"><use href="#i-phone"/></svg> <a href="tel:+78128887766">+7 (812) 888-77-66</a></p>
+        <p><svg aria-hidden="true"><use href="#i-mail"/></svg> <a href="mailto:zakaz@primebeton.ru">zakaz@primebeton.ru</a></p>
+      </div>
+      <div>
+        <h4>Мы в сети</h4>
+        <p><svg aria-hidden="true"><use href="#i-tg"/></svg> @primebeton</p>
+        <p><svg aria-hidden="true"><use href="#i-wa"/></svg> +7 (812) 888-77-66</p>
+      </div>
+    </div>
+    <div class="copyright">© 2025 PRIMEBETON. Все права защищены.</div>
+  </div>
+</footer>
+
+<div id="productModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 id="modalTitle">Бетон М300</h2>
+      <button class="modal-close" id="closeModalBtn" aria-label="Закрыть">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-image" id="modalImage"></div>
+      <div class="modal-details" id="modalDetails"></div>
+    </div>
+    <div class="modal-footer">
+      <form class="lead-form" data-form="modal" novalidate>
+        <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required autocomplete="tel" aria-label="Телефон">
+        <button type="submit" class="btn btn-primary">Заказать этот бетон</button>
+        <div class="form-msg" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var IMG_BASE = 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=600&q=65';
+
+  var products = [
+    {id:1, title:'Бетон М100', cls:'B7,5', strength:'7,5 МПа', frost:'F50', water:'W2', use:'Подготовительные работы, стяжки, фундаментные подушки.', price:'от 3 800 ₽/м³'},
+    {id:2, title:'Бетон М150', cls:'B12,5', strength:'12,5 МПа', frost:'F75', water:'W2', use:'Ленточные фундаменты малоэтажных зданий, дорожки.', price:'от 4 100 ₽/м³'},
+    {id:3, title:'Бетон М200', cls:'B15', strength:'15 МПа', frost:'F100', water:'W4', use:'Фундаменты частных домов, площадки, монолитные работы.', price:'от 4 400 ₽/м³'},
+    {id:4, title:'Бетон М250', cls:'B20', strength:'20 МПа', frost:'F100', water:'W4', use:'Монолитные плиты, перекрытия, ответственные конструкции.', price:'от 4 700 ₽/м³'},
+    {id:5, title:'Бетон М300', cls:'B22,5', strength:'22,5 МПа', frost:'F200', water:'W6', use:'Несущие конструкции, плиты перекрытия, фундаменты.', price:'от 5 100 ₽/м³'},
+    {id:6, title:'Бетон М350', cls:'B25', strength:'25 МПа', frost:'F200', water:'W8', use:'Монолитные каркасы, колонны, ригели, гидротехнические объекты.', price:'от 5 500 ₽/м³'},
+    {id:7, title:'Бетон М400', cls:'B30', strength:'30 МПа', frost:'F300', water:'W8', use:'Высоконагруженные конструкции, мосты, промышленные полы.', price:'от 5 900 ₽/м³'}
+  ];
+
+  var grid = document.getElementById('galleryGrid');
+  var modal = document.getElementById('productModal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalImage = document.getElementById('modalImage');
+  var modalDetails = document.getElementById('modalDetails');
+  var lastFocused = null;
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  var navOverlay = document.getElementById('navOverlay');
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  function iconSprite(id, size) {
+    return '<svg width="'+size+'" height="'+size+'" aria-hidden="true"><use href="#'+id+'"/></svg>';
+  }
+
+  function setMenu(open) {
+    navLinks.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navOverlay.classList.toggle('show', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+
+  navToggle.addEventListener('click', function () {
+    setMenu(!navLinks.classList.contains('open'));
+  });
+  navOverlay.addEventListener('click', function () { setMenu(false); });
+  navLinks.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { setMenu(false); });
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 900) setMenu(false);
+  });
+
+  function renderGallery() {
+    var html = '';
+    products.forEach(function (p) {
+      html += '<div class="gallery-card fade-up" data-id="'+p.id+'" tabindex="0" role="button" aria-label="Подробнее о '+escapeHtml(p.title)+'">'+
+        '<div class="gallery-img"><img src="'+IMG_BASE+'" alt="'+escapeHtml(p.title)+'" width="600" height="450" loading="lazy" decoding="async"></div>'+
+        '<div class="gallery-info">'+
+          '<h3>'+escapeHtml(p.title)+'</h3>'+
+          '<div class="gallery-meta">'+
+            '<span>'+iconSprite('i-cube',14)+' '+escapeHtml(p.cls)+'</span>'+
+            '<span>'+iconSprite('i-snow',14)+' '+escapeHtml(p.frost)+'</span>'+
+            '<span>'+iconSprite('i-drop',14)+' '+escapeHtml(p.water)+'</span>'+
+          '</div>'+
+          '<p>'+escapeHtml(p.use)+'</p>'+
+          '<div class="price-tag">'+escapeHtml(p.price)+'</div>'+
+        '</div></div>';
+    });
+    grid.innerHTML = html;
+    grid.addEventListener('click', onCardActivate);
+    grid.addEventListener('keydown', function (e) {
+      if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('gallery-card')) {
+        e.preventDefault();
+        onCardActivate(e);
+      }
+    });
+    observeFade(grid.querySelectorAll('.fade-up'));
+  }
+
+  function onCardActivate(e) {
+    var card = e.target.closest('.gallery-card');
+    if (!card) return;
+    openModal(parseInt(card.getAttribute('data-id'), 10));
+  }
+
+  function openModal(id) {
+    var p = null;
+    for (var i = 0; i < products.length; i++) { if (products[i].id === id) { p = products[i]; break; } }
+    if (!p) return;
+    lastFocused = document.activeElement;
+    modalTitle.textContent = p.title;
+    modalImage.innerHTML = '<img src="'+IMG_BASE+'" alt="'+escapeHtml(p.title)+'" width="600" height="450" loading="lazy" decoding="async">';
+    modalDetails.innerHTML =
+      '<div class="detail-item"><span class="detail-label">Класс</span><span class="detail-value">'+escapeHtml(p.cls)+'</span></div>'+
+      '<div class="detail-item"><span class="detail-label">Прочность</span><span class="detail-value">'+escapeHtml(p.strength)+'</span></div>'+
+      '<div class="detail-item"><span class="detail-label">Морозостойкость</span><span class="detail-value">'+escapeHtml(p.frost)+'</span></div>'+
+      '<div class="detail-item"><span class="detail-label">Водонепроницаемость</span><span class="detail-value">'+escapeHtml(p.water)+'</span></div>'+
+      '<div class="detail-item"><span class="detail-label">Применение</span><span class="detail-value">'+escapeHtml(p.use)+'</span></div>'+
+      '<div class="modal-price">'+escapeHtml(p.price)+'</div>';
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('closeModalBtn').focus();
+  }
+
+  function closeModal() {
+    modal.classList.remove('active');
+    document.body.style.overflow = '';
+    if (lastFocused && lastFocused.focus) lastFocused.focus();
+  }
+
+  document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      if (modal.classList.contains('active')) closeModal();
+      if (navLinks.classList.contains('open')) setMenu(false);
+    }
+  });
+
+  var calcIds = ['volume','grade','delivery','additive','unloading'];
+  var totalEl = document.getElementById('totalPrice');
+  var calcInputs = calcIds.map(function (id) { return document.getElementById(id); });
+
+  function updateCalc() {
+    var v = parseFloat(calcInputs[0].value) || 1;
+    var g = parseFloat(calcInputs[1].value);
+    var d = parseFloat(calcInputs[2].value);
+    var a = parseFloat(calcInputs[3].value);
+    var u = parseFloat(calcInputs[4].value);
+    var total = v * g + d + a * v + u;
+    totalEl.textContent = Math.round(total).toLocaleString('ru-RU') + ' ₽';
+  }
+  calcInputs.forEach(function (el) {
+    el.addEventListener('input', updateCalc);
+    el.addEventListener('change', updateCalc);
+  });
+  updateCalc();
+
+  function showMsg(el, text, type) {
+    el.textContent = text;
+    el.className = 'form-msg ' + type;
+    clearTimeout(el._t);
+    el._t = setTimeout(function () {
+      if (el.textContent === text) { el.textContent = ''; el.className = 'form-msg'; }
+    }, 5000);
+  }
+
+  document.querySelectorAll('.lead-form').forEach(function (form) {
+    var msg = form.querySelector('.form-msg');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var phone = form.querySelector('input[type=tel]');
+      var name = form.querySelector('input[type=text]');
+      if (phone.value.replace(/\D/g, '').length < 10) {
+        showMsg(msg, 'Укажите корректный телефон', 'error');
+        phone.focus();
+        return;
+      }
+      if (name && !name.value.trim()) {
+        showMsg(msg, 'Укажите ваше имя', 'error');
+        name.focus();
+        return;
+      }
+      showMsg(msg, '✓ Заявка отправлена! Перезвоним в течение 15 минут', 'success');
+      form.reset();
+      if (form.dataset.form === 'modal') setTimeout(closeModal, 1200);
+    });
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var hash = a.getAttribute('href');
+      if (hash === '#') return;
+      var target = document.querySelector(hash);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    });
+  });
+
+  var io = null;
+  function observeFade(els) {
+    if (!('IntersectionObserver' in window)) {
+      els.forEach(function (el) { el.classList.add('appear'); });
+      return;
+    }
+    if (!io) {
+      io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add('appear'); io.unobserve(en.target); }
+        });
+      }, {threshold: 0.08, rootMargin: '0px 0px -40px 0px'});
+    }
+    els.forEach(function (el) { io.observe(el); });
+  }
+
+  renderGallery();
+  observeFade(document.querySelectorAll('.fade-up:not(.gallery-card)'));
+})();
+</script>
+</body>
+</html>
